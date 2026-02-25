@@ -11,16 +11,16 @@ while True:
     opcao=int(input("qual a opcao?"))
 
     if opcao==1:
-        nome=input("qual o nome do produto? ")
+        nome=input("qual o nome do  novo produto? ")
         quantidade=int(input("qual a quantidade?"))
         estoque[nome]=quantidade
-        print("Produto adicionado com sucesso")
+        print("Produto adicionado com sucesso!!")
 
     elif opcao==2:
-        nome=input("qual o nome do produto para remover? ")
+        nome=input("qual o nome do produto para remover do estoque? ")
         if nome in estoque:
             del estoque[nome]
-            print("produto removido com sucesso")
+            print("produto removido com sucesso!!")
     elif opcao==3:
         print("/n====ESTOQUE ATUAL===")
         for produto, estoque_atual in estoque.items():
@@ -41,3 +41,4 @@ while True:
         break
     else:
         print("Opção inválida.")
+
